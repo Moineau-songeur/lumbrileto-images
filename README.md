@@ -22,7 +22,9 @@ se pousse **chez lui**, séparément.
 | `fond-bann-clair.svg` | Le décor de nuages derrière le bandeau de la page d'accueil, **version claire**. |
 | `fond-bann-sombre.svg` | Le même décor, **version sombre**. Les deux ne diffèrent pas que par la teinte des nuages : les traits sont noirs ici, blancs dans la version claire. |
 | `fond-bann-saison.svg` | Sa **version saisonnière**. Copie conforme de la sombre pour l'instant, à recolorier quand tu voudras. |
-| `cadre-avatar.svg`, `cadre-liste-membre.svg`, `chouette.svg`, `nuage.svg`, `soleil-nuage-titre.svg` | Déposés, publiés, mais **pas encore appelés** par le forum. |
+| `cadre-avatar-clair/sombre/saison.svg` | Le cadre du profil affiché. Appelé par `--profil-cadre` dans `src/css/01-tokens.css`. Pas de version sans suffixe : les trois thèmes suffisent, elle ne servait plus à rien. |
+| `cadre-liste-membre-clair/sombre/saison.svg` | Le même cadre, redimensionné pour la liste des membres. Appelé par `--membres-cadre`. Même chose : pas de version sans suffixe. |
+| `chouette.svg`, `nuage.svg`, `soleil-nuage-titre.svg` | Déposés, publiés, mais **pas encore appelés** par le forum. |
 
 ## La règle des noms : `dessin-thème.svg`
 
