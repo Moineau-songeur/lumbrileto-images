@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 401.18 299.98">
+  <defs>
+    <style>
+      .cls-1, .cls-10, .cls-14, .cls-16 {
+        fill: none;
+      }
+
+      .cls-2 {
+        fill: #f4f4f4;
+      }
+
+      .cls-3 {
+        fill: #9f999a;
+      }
+
+      .cls-4 {
+        fill: #131c2f;
+      }
+
+      .cls-5 {
+        fill: #9f999a;
+      }
+
+      .cls-6 {
+        fill: #131c2f;
+      }
+
+      .cls-7 {
+        clip-path: url(#clip-path);
+      }
+
+      .cls-8 {
+        fill: #131c2f;
+      }
+
+      .cls-15, .cls-9 {
+        fill: #9f999a;
+      }
+
+      .cls-9 {
+        stroke: #131c2f;
+      }
+
+      .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-16, .cls-9 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-10, .cls-11, .cls-12, .cls-15, .cls-9 {
+        stroke-width: 0.58px;
+      }
+
+      .cls-10, .cls-11, .cls-12, .cls-15, .cls-16 {
+        stroke: #131c2f;
+      }
+
+      .cls-11 {
+        fill: #9f999a;
+      }
+
+      .cls-12 {
+        fill: none;
+      }
+
+      .cls-13 {
+        fill: #131c2f;
+        stroke-width: 0.5px;
+      }
+
+      .cls-13, .cls-14 {
+        stroke: #62585b;
+      }
+
+      .cls-14, .cls-16 {
+        stroke-width: 0.46px;
+      }
+
+      .cls-15 {
+        stroke-linecap: round;
+        stroke-linejoin: bevel;
+      }
+    </style>
+    <clipPath id="clip-path" transform="translate(7.28 0.29)">
+      <rect class="cls-1" x="328.49" y="255.19" width="35.98" height="46.64"/>
+    </clipPath>
+  </defs>
+  <title>fond-bann</title>
+    <g id="nuage-droit">
+      <g id="dessous-top">
+        <path id="fond" class="cls-9" d="M393.29,115.92c-9.11,3.52-15.27,13.16-16.32,22.46s2.89,18.48,9.33,25.29A10.13,10.13,0,0,0,383,175.16,35.25,35.25,0,0,0,364,193.6c-3.63,8.32-3.12,20.66.5,29.49,6.06-3.31,13.34-6.35,28.45-4.1Z" transform="translate(7.28 0.29)"/>
+        <g id="line">
+          <path class="cls-10" d="M365.53,206.89c-.15-7.78,3.13-15.95,9.13-20.32" transform="translate(7.28 0.29)"/>
+          <path class="cls-11" d="M381.57,182.38a7.78,7.78,0,0,0-3.77,2" transform="translate(7.28 0.29)"/>
+          <path class="cls-10" d="M393,154.89a19.57,19.57,0,0,1-7.32-9.8,14.77,14.77,0,0,1,1.27-12" transform="translate(7.28 0.29)"/>
+          <path class="cls-10" d="M392.91,121A19,19,0,0,0,381.8,136.2" transform="translate(7.28 0.29)"/>
+          <path class="cls-11" d="M372.92,217.87a8.85,8.85,0,0,1-1.93-4.06,26.35,26.35,0,0,1-.47-4.52" transform="translate(7.28 0.29)"/>
+          <path class="cls-11" d="M367.3,219.78a8.93,8.93,0,0,1-1.66-4.7" transform="translate(7.28 0.29)"/>
+          <path class="cls-10" d="M383.06,203.7a3.92,3.92,0,0,1,4.82-.28,5.07,5.07,0,0,1,2,4.58,6.32,6.32,0,0,1-4.39,5.31,7,7,0,0,1-6.75-1.71,9.71,9.71,0,0,1-2.16-3.49,12.39,12.39,0,0,1-.55-7.32,10.06,10.06,0,0,1,4.11-6,7.84,7.84,0,0,1,1.55-7,12.93,12.93,0,0,1,6.11-4,8.21,8.21,0,0,1,4.69-9.76" transform="translate(7.28 0.29)"/>
+          <path class="cls-10" d="M385.42,209.4a2.57,2.57,0,0,1-4.37-2.51" transform="translate(7.28 0.29)"/>
+          <path class="cls-10" d="M392.78,203.5a7.48,7.48,0,0,0-9.22-4" transform="translate(7.28 0.29)"/>
+          <path class="cls-12" d="M392.6,198.07a7.08,7.08,0,0,0-5.92-3" transform="translate(7.28 0.29)"/>
+        </g>
+      </g>
+      <g id="milieu">
+        <path id="fond-2" data-name="fond" class="cls-13" d="M393.31,298.37h-3.55s-1.67-6.38-15.21-7.55c0,0,1.92-27.75-34.15-28.76a14.39,14.39,0,0,1,10.22-14.28,30.6,30.6,0,0,1,17.3-26.47c7.84-3.62,16.89-4.21,25.39-2.73" transform="translate(7.28 0.29)"/>
+        <g id="line-2" data-name="line">
+          <path class="cls-14" d="M393.31,226a27.89,27.89,0,0,0-8.32-1.12A28.54,28.54,0,0,0,377,226a17.13,17.13,0,0,0-9.58,7,14.46,14.46,0,0,0-1.77,11.66,12.5,12.5,0,0,0,8.15,8.35,11,11,0,0,0,11.12-3,8.45,8.45,0,0,0,2.16-4.67,6.63,6.63,0,0,0-1.31-5,7.65,7.65,0,0,0-7.49-2.16,4.48,4.48,0,0,0-3,2.58" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M368.59,237.31a14.5,14.5,0,0,1,8.8-8.08" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M364,258a23.53,23.53,0,0,0,14.22,4.71A18.66,18.66,0,0,0,393.31,255" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M382.27,269.09a17.4,17.4,0,0,0,11.06-4.23" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M385.16,273a16.91,16.91,0,0,0,5.27-1.39" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M344.82,262.3a9.54,9.54,0,0,1,5-8.25" transform="translate(7.28 0.29)"/>
+          <path class="cls-14" d="M380.74,235.74a7.73,7.73,0,0,0-7.13,2.2,7,7,0,0,0-1.4,7.05,5.75,5.75,0,0,0,1,1.76,5.41,5.41,0,0,0,4.76,1.72,5.25,5.25,0,0,0,4-3" transform="translate(7.28 0.29)"/>
+        </g>
+      </g>
+      <g id="dessus-bas">
+        <path id="fond-3" data-name="fond" class="cls-15" d="M270.3,299.32c0-6.49,3.93-12.61,9.33-16.21s12.11-4.88,18.59-4.53a14.14,14.14,0,0,1,9.54-11.1c4.84-1.53,10.19-.73,14.85,1.29,5.6-5.84,13.93-8.24,22-8.18,8.24.05,16.61,2.54,22.9,7.85S377.8,282,377,290.22a18,18,0,0,1,9.24,2,15.68,15.68,0,0,1,7,7.15Z" transform="translate(7.28 0.29)"/>
+        <g id="line-3" data-name="line">
+          <path class="cls-16" d="M322.77,268.94c-.1-.18-.38-.06-.52.09a17.32,17.32,0,0,0-5.13,14.59" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M330.91,284A9.84,9.84,0,0,0,348,286.77a7.78,7.78,0,0,0,1.62-6.14,5.5,5.5,0,0,0-4.3-4.39,4.3,4.3,0,0,0-4.83,3.36" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M329,269.24a25.72,25.72,0,0,1,21-2.68" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M358.52,269.49a20.64,20.64,0,0,1,12,19.21" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M296.73,281.75a6.18,6.18,0,0,1,5.13-3.71" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M274,299.32a17.06,17.06,0,0,1,13.32-15.52" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M311,272.4a.55.55,0,0,1,.33-.14,12.19,12.19,0,0,1,7.44,1.17" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M296.85,299.39a9.21,9.21,0,0,1,4.26-4.6,17,17,0,0,1,6.11-1.78,20.66,20.66,0,0,1,9,.71c3,.95,6,3,7.14,5.5" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M349.66,296.55a14.34,14.34,0,0,0,9.41-16.81" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M344.66,285.86A6.8,6.8,0,1,1,338.87,274" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M361.31,294.11a11.15,11.15,0,0,0,3.05-5" transform="translate(7.28 0.29)"/>
+          <path class="cls-16" d="M286.3,299.1a9.37,9.37,0,0,1,6.84-6.76" transform="translate(7.28 0.29)"/>
+        </g>
+      </g>
+    </g>
+</svg>

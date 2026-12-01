@@ -27,6 +27,11 @@ se pousse **chez lui**, séparément.
 | `nuage-clair/sombre/saison.svg` | Le nuage décoratif des catégories et des profils. Appelé par `--nuage` dans `src/css/01-tokens.css`. Pas de version sans suffixe : elle ne servait plus à rien. |
 | `soleil-nuage-titre-clair/sombre/saison.svg` | L'illustration derrière le titre d'un sujet. Appelée par `--sujet-titre-image`. Même chose : pas de version sans suffixe. |
 | `chouette.svg` | Déposée, publiée, mais **pas encore appelée** par le forum. |
+| `fond-bann-maisons-clair/sombre/saison.svg` | Le décor du bandeau, **juste les maisons**, le reste transparent — pour l'animer séparément au survol. |
+| `fond-bann-nuage-droit-clair/sombre/saison.svg` | Le même décor, **juste le nuage du coin droit**, le reste transparent. |
+| `fond-bann-nuage-haut-gauche-clair/sombre/saison.svg` | Le même décor, **juste le nuage en haut à gauche**, le reste transparent. |
+| `fond-bann-nuage-haut-milieu-clair/sombre/saison.svg` | Le même décor, **juste le nuage du haut au centre**, le reste transparent. |
+| `fond-bann-nuage-bas-gauche-clair/sombre/saison.svg` | Le même décor, **juste le nuage du coin bas-gauche**, le reste transparent. |
 
 ## La règle des noms : `dessin-thème.svg`
 
@@ -46,6 +51,20 @@ autres** : ce sont trois fichiers distincts.
 
 Si tu renommes un fichier, pense à l'adresse qui le désigne dans le CSS : elle
 contient le nom.
+
+## Le bandeau découpé en morceaux
+
+`fond-bann-*.svg` existe aussi en version découpée : `fond-bann-maisons-*.svg`,
+`fond-bann-nuage-droit-*.svg`, `fond-bann-nuage-haut-gauche-*.svg`,
+`fond-bann-nuage-haut-milieu-*.svg`, `fond-bann-nuage-bas-gauche-*.svg`. Chacun
+ne garde qu'un seul groupe du dessin d'origine (`<g id="maisons">`,
+`<g id="nuage-droit">`...), le reste rendu transparent — pensé pour empiler
+plusieurs images de fond en CSS et animer chacune séparément au survol, sans
+toucher au dessin complet.
+
+**Ce sont des copies, pas des reflets** : recolorier `fond-bann-sombre.svg`
+avec l'outil *Couleurs des SVG* ne change aucun des morceaux — il faudra
+reporter la retouche à la main sur chacun, ou refaire le découpage.
 
 ## Ajouter une image
 
