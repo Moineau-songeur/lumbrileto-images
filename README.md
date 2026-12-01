@@ -24,7 +24,9 @@ se pousse **chez lui**, séparément.
 | `fond-bann-saison.svg` | Sa **version saisonnière**. Copie conforme de la sombre pour l'instant, à recolorier quand tu voudras. |
 | `cadre-avatar-clair/sombre/saison.svg` | Le cadre du profil affiché. Appelé par `--profil-cadre` dans `src/css/01-tokens.css`. Pas de version sans suffixe : les trois thèmes suffisent, elle ne servait plus à rien. |
 | `cadre-liste-membre-clair/sombre/saison.svg` | Le même cadre, redimensionné pour la liste des membres. Appelé par `--membres-cadre`. Même chose : pas de version sans suffixe. |
-| `chouette.svg`, `nuage.svg`, `soleil-nuage-titre.svg` | Déposés, publiés, mais **pas encore appelés** par le forum. |
+| `nuage-clair/sombre/saison.svg` | Le nuage décoratif des catégories et des profils. Appelé par `--nuage` dans `src/css/01-tokens.css`. Pas de version sans suffixe : elle ne servait plus à rien. |
+| `soleil-nuage-titre-clair/sombre/saison.svg` | L'illustration derrière le titre d'un sujet. Appelée par `--sujet-titre-image`. Même chose : pas de version sans suffixe. |
+| `chouette.svg` | Déposée, publiée, mais **pas encore appelée** par le forum. |
 
 ## La règle des noms : `dessin-thème.svg`
 
@@ -35,7 +37,7 @@ fond-bann-clair.svg     fond-bann-sombre.svg     fond-bann-saison.svg
 ```
 
 Les suffixes reconnus sont **`-clair`**, **`-sombre`** et **`-saison`**. Un fichier
-sans suffixe (`nuage.svg`) est une version unique, la même pour les trois thèmes.
+sans suffixe (`chouette.svg`) est une version unique, la même pour les trois thèmes.
 
 C'est cette règle qui permet à l'outil du simulateur (*Couleurs des SVG*) de
 regrouper les versions d'un dessin, de passer de l'une à l'autre, et d'en créer
