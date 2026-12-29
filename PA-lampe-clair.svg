@@ -72,10 +72,11 @@
         fill: #5478b6;
       }
 
-      /* Respiration de l'aureole : l'intensite des deux lueurs module
-         doucement, en decalage l'une de l'autre pour un effet moins
-         mecanique qu'un simple battement synchrone. Amplitude plus
-         marquee qu'en sombre/saison : c'est la version claire. */
+      /* Respiration de l'aureole : les deux lueurs montent et
+         descendent ENSEMBLE (meme duree, meme depart) -- lueur-int
+         reste toujours plus opaque que lueur-ext, chacune dans sa
+         propre plage. Amplitude plus marquee qu'en sombre/saison :
+         c'est la version claire. */
       @keyframes respiration-lueur {
         0%, 100% { opacity: var(--lueur-min); }
         50%      { opacity: var(--lueur-max); }
@@ -83,12 +84,12 @@
       #lueur-ext {
         --lueur-min: 0.08;
         --lueur-max: 0.55;
-        animation: respiration-lueur 3.4s ease-in-out infinite;
+        animation: respiration-lueur 3s ease-in-out infinite;
       }
       #lueur-int {
         --lueur-min: 0.45;
         --lueur-max: 1;
-        animation: respiration-lueur 2.7s ease-in-out infinite -0.6s;
+        animation: respiration-lueur 3s ease-in-out infinite;
       }
     </style>
   </defs>
