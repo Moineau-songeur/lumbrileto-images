@@ -1,7 +1,8 @@
-<svg id="Pinterest" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116.94 114.19">
+<svg id="Pinterest" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.62 63.83">
   <defs>
     <style>
       .cls-1 {
+        isolation: isolate;
         font-size: 72px;
         font-family: Zallman-Regular, ZallmanCaps;
       }
