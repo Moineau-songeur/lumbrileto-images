@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 305.69 191.04">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+      }
+
+      .cls-2 {
+        fill: #101e35;
+      }
+
+      .cls-3 {
+        fill: #0f121a;
+      }
+
+      .cls-4 {
+        fill: #305281;
+      }
+
+      .cls-5 {
+        fill: #7d8fa4;
+      }
+
+      .cls-6, .cls-7 {
+        fill: #101e35;
+      }
+
+      .cls-7 {
+        stroke: #101e35;
+        stroke-miterlimit: 10;
+        stroke-width: 0.5px;
+      }
+
+      .cls-11, .cls-8 {
+        fill: #756059;
+      }
+
+      .cls-9 {
+        fill: #7d8fa4;
+      }
+
+      .cls-10 {
+        fill: #7d8fa4;
+      }
+
+      .cls-11 {
+        font-size: 21.17px;
+        font-family: Zallman-Regular, ZallmanCaps;
+      }
+
+      .cls-12 {
+        fill: #0f121a;
+      }
+
+      .cls-13, .cls-14 {
+        fill: #9ebfdc;
+      }
+
+      .cls-13 {
+        opacity: 0.25;
+      }
+
+      .cls-14 {
+        opacity: 0.78;
+      }
+
+      .cls-15 {
+        fill: #305281;
+      }
+
+      .cls-16 {
+        fill: #ceb54c;
+      }
+    </style>
+  </defs>
+  <title>PA</title>
+  <g id="lampe">
+      <path id="lueur-ext" class="cls-13" d="M307.53,152.33a30.49,30.49,0,1,0-46.31,26.06h31.65A30.47,30.47,0,0,0,307.53,152.33Z" transform="translate(-2.32 -2.98)" style="fill:#7d8fa4"/>
+      <circle id="lueur-int" class="cls-14" cx="275.48" cy="150.09" r="17.26"/>
+      <g id="pied">
+        <path class="cls-8" d="M288.58,175.69h-.11a8.54,8.54,0,0,0-6-7.91v-4.15h-9.42v4.15a8.56,8.56,0,0,0-6,7.91H267a1.35,1.35,0,0,0,0,2.7h21.58a1.35,1.35,0,1,0,0-2.7Z" transform="translate(-2.32 -2.98)" style="fill:#101e35"/>
+      </g>
+      <g id="verre">
+        <path class="cls-15" d="M290.54,148.14a11.64,11.64,0,0,0-7.37-6V105.65L272.42,99.1v43a11.64,11.64,0,0,0-7.37,6A9.63,9.63,0,0,0,266.61,159a9.23,9.23,0,0,0,7,2.82v1.84H282v-1.84a9.23,9.23,0,0,0,7-2.82A9.64,9.64,0,0,0,290.54,148.14Z" transform="translate(-2.32 -2.98)"/>
+      </g>
+      <path id="flamme" class="cls-16" d="M277.79,145.67c-4.57,10.9-3.43,15.21-1.93,16.92a2.42,2.42,0,0,0,3.86,0C281.23,160.88,282.37,156.57,277.79,145.67Z" transform="translate(-2.32 -2.98)"/>
+    </g>
+</svg>
