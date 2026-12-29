@@ -71,6 +71,24 @@
       .cls-16 {
         fill: #ef7b5a;
       }
+
+      /* Legere respiration de l'aureole : l'intensite des deux
+         lueurs module doucement, en decalage l'une de l'autre pour
+         un effet moins mecanique qu'un simple battement synchrone. */
+      @keyframes respiration-lueur {
+        0%, 100% { opacity: var(--lueur-min); }
+        50%      { opacity: var(--lueur-max); }
+      }
+      #lueur-ext {
+        --lueur-min: 0.25;
+        --lueur-max: 0.4;
+        animation: respiration-lueur 3.4s ease-in-out infinite;
+      }
+      #lueur-int {
+        --lueur-min: 0.78;
+        --lueur-max: 0.95;
+        animation: respiration-lueur 2.7s ease-in-out infinite -0.6s;
+      }
     </style>
   </defs>
   <title>PA</title>
